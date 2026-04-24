@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/infographic.css">
+  <link rel="icon" type="image/png" href="favicon.webp">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"><img class="logo" src="logo1.webp" alt="logo"></a>
+      </div>
+      <ul class="menu">
+        <li><button class="menuItem" id="theme-btn">Dark</button></li>
+        <li><a class="menuItem" href="instruction.html">Red din stilet</a></li>
+        <li><a class="menuItem" href="register.html">Få hjælp</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main>
+
+
+    <h1 class="side2">Udfyld vores registeringsformular og find din næste hjælp</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <!-- <h2 class="tilmeld"></h2> -->
+
+
+        <!-- <div class="grid"> -->
+        <form id="webform">
+          <div class="container">
+
+            <div class="form-group">
+              <fieldset>
+                <legend>
+                  <label for="situation">Vælg din emergency</label>
+                </legend>
+
+                <div class="situation">
+                  <label for="handy-woman">
+                    <input type="radio" id="handy-woman" name="situation" value="handy-woman" required />
+                    Handy-woman</label>
+
+                  <label for="skaf_hjælp">
+                    <input type="radio" id="skaf_hjælp" name="situation" value="skaf_hjælp" required />
+                    Skaf hjælp</label>
+
+                  <label for="classy">
+                    <input type="radio" id="classy" name="situation" value="classy" required />
+                    Classy girl</label>
+                </div>
+
+              </fieldset>
+
+            </div>
+
+            <div class="form-group">
+              <label for="fornavn">Fornavn</label>
+              <input type="text" id="fornavn" name="fornavn" required />
+              <p class="error-message">Dette felt er påkrævet *</p>
+            </div>
+
+            <div class="form-group">
+              <label for="efternavn">Efternavn</label>
+              <input type="text" id="efternavn" name="efternavn" required />
+              <p class="error-message">Dette felt er påkrævet *</p>
+            </div>
+
+            <div class="form-group">
+              <label for="alder">Din alder</label>
+              <input type="alder" id="alder" name="alder" required />
+              <p class="error-message">Dette felt er påkrævet *</p>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Beskriv din nødsitation</label>
+              <input type="nødsituation" id="nødsitation" name="nødsituation" required />
+              <p class="error-message">Dette felt er påkrævet *</p>
+            </div>
+            <div class="form-group">
+              <label for="alder">Hvad skal du bruge hjælp til?</label>
+              <input type="hjælp" id="hjælp" name="hjælp" required />
+              <p class="error-message">Dette felt er påkrævet *</p>
+              <label for="terms">
+                <input type="checkbox" id="terms" name="Jeg accepterer betingelserne" value="yes" />
+                Jeg accepterer betingelserne
+              </label>
+            </div>
+            <div class="form-group">
+              <button>Tilmeld dig</button>
+            </div>
+
+        </form>
+
+    </section>
+
+
+
+    <section id="form-summary">
+      <div class="container1">
+
+        <h3>Oversigt over dine oplysninger</h2>
+          <article>
+            <p class="placeholder"></p>
+
+            <div class="output">
+
+              <p><strong>Din emergency:</strong> <span id="emergency"></span></p>
+
+              <p><strong>Fornavn:</strong> <span id="for_output"></span></p>
+
+              <p><strong>Efternavn:</strong> <span id="efter_output"></span></p>
+
+              <p><strong>Alder:</strong> <span id="alder_output"></span></p>
+
+              <p><strong>Beskriv din nødsituation:</strong> <span id="nødsituation_output"></span></p>
+
+              <p><strong>Hvad skal du bruge hjælp til?:</strong> <span id="hjælp_output"></span></p>
+
+              <p><strong>Betingelser accepteret:</strong> <span id="betingelser"></span></p>
+
+              <button onclick="updateSummary()">Se opsummering</button>
+
+            </div>
+
+          </article>
+
+      </div>
+
+    </section>
+
+
+
+
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/lightdark.js"></script>
+</body>
+
+</html>
